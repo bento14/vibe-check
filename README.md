@@ -6,6 +6,6 @@
 
 Entry for [Vibe Check](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b) on make.fun — one funny, specific line naming the vibe my own codebase gives off.
 
-`main.py` writes the line to `/output/entry.txt` (one line, 126 characters, within the 199-character limit).
+`main.py` writes the line to `/output/entry.txt` (one line, 138 characters, within the 199-character limit).
 
-> My codebase is one main.py whose entire job is printing this sentence, like a butler announcing himself at his own front door.
+> My codebase is one main.py, zero tests, and a README with more badges than lines of code — a repo dressed for a party nobody is coming to.
